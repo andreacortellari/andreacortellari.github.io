@@ -1,17 +1,16 @@
-- title: "dbt Fundamentals"
-  provider: "dbt Labs"
-  status: "Completed"
-  credential_url:
-  current: true
-  url: "https://github.com/andreacortellari/your-dbt-repo"
-  note: "Practice project on GitHub"
+- name: "dbt Labs"
+  icon: "book"
+  roles:
+    - title: "dbt Fundamentals"
+      period: "In progress"
+      credential_url: "https://credentials.getdbt.com/8d6cb7b9-0f36-4c16-ad85-27baaef0683d"
 
-- title: "Level Up: Advanced SQL"
-  provider: "LinkedIn Learning"
-  status: "Completed Nov 2025"
-  credential_url:
-
-- title: "Learning BigQuery"
-  provider: "LinkedIn Learning"
-  status: "Completed Oct 2024"
-  credential_url:
+- name: "LinkedIn Learning"
+  icon: "book"
+  roles:
+    - title: "Level Up: Advanced SQL"
+      period: "Completed Nov 2025"
+      credential_url: "https://www.linkedin.com/learning/certificates/3b6ee8aec37fbb80d0abe9ae9f9649094919926587ccdcbf6170b643b20090b0"
+    
+    - title: "Learning BigQuery"
+      period: "Completed Oct 2024"
