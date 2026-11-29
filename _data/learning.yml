@@ -2,7 +2,7 @@
   icon: "book"
   roles:
     - title: "dbt Fundamentals"
-      period: "In progress"
+      period: "Completed Nov 2026"
       credential_url: "https://credentials.getdbt.com/8d6cb7b9-0f36-4c16-ad85-27baaef0683d"
 
 - name: "LinkedIn Learning"
