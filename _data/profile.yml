@@ -51,6 +51,7 @@ labels:
   last_updated: "Last updated"
   tab_learning: "Learning"
   learning: "Courses"
+  credential: "View certificate"
 
 # The "Outside" tab (the list itself comes from the feed, see README)
 translations:
