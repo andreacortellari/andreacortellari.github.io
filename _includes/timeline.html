@@ -12,10 +12,13 @@
       <ol class="roles">
         {%- for role in item.roles %}
         <li class="role">
-          <h4>{{ role.title }}</h4>
+          <h4>{% if role.url %}<a href="{{ role.url }}">{{ role.title }}</a>{% else %}{{ role.title }}{% endif %}</h4>
           <p class="when">{{ role.period }}</p>
           {%- if role.description %}
           {{ role.description | markdownify | replace: '<p>', '<p class="desc">' }}
+          {%- endif %}
+          {%- if role.credential_url %}
+          <p class="credential"><a href="{{ role.credential_url }}">{{ site.data.profile.labels.credential }}</a></p>
           {%- endif %}
         </li>
         {%- endfor %}
